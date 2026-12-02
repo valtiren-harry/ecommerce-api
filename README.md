@@ -683,12 +683,3 @@ The `Result<T>` / `Error` pattern is used in every service method. No exceptions
 | Unauthorized | 401 |
 | Forbidden | 403 |
 | Failure | 500 |
-
----
-
-## Author
-
-**Abdalla Aboaziz**
-
-- GitHub: [github.com/Abdalla-Aboaziz]([https://github.com/Longway-Harry](https://github.com/Longway-Harry))
-- 📧 pnu4764@gmail.com
